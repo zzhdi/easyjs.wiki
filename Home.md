@@ -1,0 +1,1 @@
+Welcome to the easyjs wiki!
